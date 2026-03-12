@@ -1,0 +1,265 @@
+/* Общие стили */
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #022c24;
+    margin: 0;
+    padding: 0;
+}
+
+/* Шапка лаб9 */
+.header {
+    background: #abeee0;
+    padding: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.header .logo {
+    display: block;
+    margin: 0 auto 20px auto;
+    height: 80px;
+    width: auto;
+}
+
+.header-text-area {
+    float: left;
+    width: 400px;
+    padding: 20px;
+}
+
+.service-title {
+    font-size: 35px;
+    font-weight: bold;
+    color: #0d4138;
+    margin-bottom: 30px;
+}
+/* Вход и регистрация */
+.header-text-area .register-link {
+    display: inline-block;
+    color: #21c19e;
+    text-decoration: underline;
+    font-size: 25px;
+    margin-right: 78px;
+    float: none;
+    line-height: normal;
+}
+
+.icons-for-parallax {
+    float: right;
+    width: 400px;
+    height: 300px;
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    margin-top: 20px;
+}
+
+.icons-for-parallax img {
+    position: absolute;
+    top: 0;
+}
+
+.icon-for-parallax-first {
+    width: 200px;
+    margin-top: 100px;
+    z-index: 3;
+}
+
+.icon-for-parallax-second {
+    width: 175px;
+    margin-top: 50px;
+    margin-left: 80px;
+    z-index: 2;
+}
+
+.icon-for-parallax-third {
+    width: 150px;
+    margin-left: 160px;
+    z-index: 1;
+}
+
+/* Главная страница - список статей */
+.archive {
+    width: 100%;
+    background: #1fa089;
+    color: #05433c;
+    padding: 20px 40px;
+    box-sizing: border-box;
+}
+
+/* Один пост */
+.one-post {
+    position: relative;
+    padding: 20px;
+    margin-bottom: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    background: #1fa089;
+    color: #05433c;
+}
+
+/* Заголовок поста */
+.post-title a {
+    color: #05433c;
+    text-decoration: underline;
+}
+
+/* Автор и дата */
+.article-info {
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.article-author {
+    width: 50%;
+    float: left;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.article-created-date {
+    text-align: right;
+    font-size: 14px;
+}
+
+/* Текст статьи */
+.article-text {
+    font-size: 14px;
+    width: 100%;
+    word-wrap: break-word;
+    display: block;
+    overflow: hidden;
+}
+
+.article-header {
+    overflow: hidden;
+    padding: 20px 0;
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article-header img {
+    float: left;
+    height: 40px;
+    width: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.all-articles {
+    float: right;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 40px;
+    margin-left: 20px;
+}
+
+/* Контент статьи */
+.article {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article h1 {
+    color: #ffffff;
+}
+
+/* Форма создания статьи */
+.create-post {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.create-post input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.create-post textarea {
+    width: 100%;
+    padding: 10px;
+    height: 200px;
+    font-size: 16px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.create-post input[type="submit"] {
+    padding: 10px 20px;
+    background: #ffffff;
+    color: #1abc9c;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-link {
+    float: right;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 40px;
+    margin-left: 20px;
+}
+
+/* Кнопка свернуть */
+.post-management {
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-management h2 {
+    margin: 0;
+}
+
+.fold-button {
+    float: right;
+    cursor: pointer;
+    color: #05433c;
+    font-size: 14px;
+    line-height: 40px;
+}
+
+/* Скрытые элементы */
+.one-post.folded .article-info {
+    display: none;
+}
+
+.one-post.folded .article-text {
+    display: none;
+}
+
+.one-post.folded .article-author {
+    display: none;
+}
+
+/* Тени */
+.one-post-shadow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: black;
+    opacity: 0;
+    z-index: -1;
+}
+
+.header .logo {
+    display: block;
+    margin: 0 auto 20px auto;
+    height: 80px;
+    width: auto;
+    position: relative;
+}

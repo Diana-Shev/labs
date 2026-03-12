@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Вход</title>
+        <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+    </head>
+    <body>
+        <div class="header">
+            <img src="{% static 'img/dpb-logo.png' %}" />
+            <a href="/register/" class="auth-link">Регистрация</a>
+        </div>
+        <div class="auth-form">
+            <h1>Вход</h1>
+            <form method="POST">
+                {% csrf_token %}
+                <input type="text" name="username"
+                    placeholder="Имя пользователя"
+                    value="{{ form.username }}">
+                <input type="password" name="password"
+                    placeholder="Пароль">
+                <input type="submit" value="Войти">
+            </form>
+            {% if form.errors %}
+                <div class="errors">{{ form.errors }}</div>
+            {% endif %}
+        </div>
+    </body>
+</html>

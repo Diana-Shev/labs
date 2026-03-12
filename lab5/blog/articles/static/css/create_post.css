@@ -1,0 +1,73 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    padding: 20px;
+    text-align: center;
+}
+
+.header img {
+    height: 40px;
+    width: auto;
+}
+
+.create-post {
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}
+
+.create-post h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.create-post input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    box-sizing: border-box;
+    border: none;
+    border-radius: 4px;
+}
+
+.create-post textarea {
+    width: 100%;
+    padding: 10px;
+    height: 200px;
+    font-size: 16px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 4px;
+}
+
+.create-post input[type="submit"] {
+    padding: 10px 30px;
+    background: #ffffff;
+    color: #1abc9c;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.create-post input[type="submit"]:hover {
+    background: #f0f0f0;
+}
+
+.errors {
+    color: red;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 10px;
+}

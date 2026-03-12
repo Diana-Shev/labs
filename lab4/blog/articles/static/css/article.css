@@ -1,0 +1,97 @@
+/* Общие стили */
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Шапка главной страницы */
+.header {
+    padding: 20px;
+    text-align: center;
+}
+
+.header img {
+    height: 40px;
+    width: auto;
+}
+
+/* Главная страница - список статей */
+.archive {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Один пост */
+.one-post {
+    padding: 20px 0;
+
+}
+
+/* Заголовок поста */
+.post-title a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Автор и дата */
+.article-info {
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.article-author {
+    width: 50%;
+    float: left;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.article-created-date {
+    text-align: right;
+    font-size: 14px;
+}
+
+/* Текст статьи */
+.article-text {
+    font-size: 14px;
+}
+
+
+.article-header {
+    overflow: hidden;
+    padding: 20px 0;
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article-header img {
+    float: left;
+    height: 40px;
+    width: auto;
+    margin: 0;  
+    padding: 0;
+}
+
+.all-articles {
+    float: right;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 40px; 
+}
+
+/* Контент статьи */
+.article {
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.article h1 {
+    color: #ffffff;
+}
